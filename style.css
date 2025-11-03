@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Work Sans", sans-serif;
+
+}
+body{
+    background-color:hsl(275, 100%, 97%);
+    
+    box-sizing: border-box;
+}
+/* parte del main*/
+#main{
+    width: 100%;
+
+}
+
+h1, h4{
+    color: hsl(292, 42%, 14%);
+}
+
+/*Parte del fondo */
+.fondo{
+    width: 100%;
+    height: 50vh;
+    background-image: url("assets/images/background-pattern-mobile.svg");
+    background-position: initial;
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin: 0;
+    z-index: -1;
+;
+}
+
+.faqs{
+    max-width: 320px;
+    margin: auto;
+    position: relative;
+    top: -300px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+
+
+.container-title{
+    display: flex;
+    align-items: center;
+    padding: 10px 0 0;
+}
+
+.container-title img{
+    width: 25px;
+    margin-right: 20px;
+}
+.title{
+    font-size: 2rem;
+    font-weight: 700;
+    
+}
+
+.faq-question{
+    margin: 5px 0;
+    padding: 20px 5px;
+}
+
+.faq-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 5px;
+    padding: 0  0 20px 0;
+}
+
+.question{
+    font-size:1.1rem;
+    padding-right: 15px;
+}
+
+.faq-button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.question-text{
+    color: #565555;
+    text-wrap: pretty;
+    
+}
+
+.question-text {
+  display: none;
+}
+
+.faq-question.active .question-text {
+  display: block;
+}
+
+
+@media screen and (min-width:700px) {
+
+    .fondo{
+    width: 100%;
+    height: 500px;
+    background-image: url("assets/images/background-pattern-desktop.svg");
+    background-position: initial;
+    background-repeat: no-repeat;
+    background-size: contain;
+    }
+    .faqs{
+        max-width: 500px;
+        position: relative;
+        top: -450px;
+    }
+    
+}
+
+@media screen and (min-width:1000px) {
+
+    .fondo{
+    width: 100%;
+    background-image: url("assets/images/background-pattern-desktop.svg");
+    background-position: initial;
+    background-repeat: no-repeat;
+    background-size: contain;
+    }
+    .faqs{
+        max-width: 520px;
+        position: relative;
+        top: -380px;
+    }
+    .container-title img{
+    width: 30px;
+    
+}
+
+}
